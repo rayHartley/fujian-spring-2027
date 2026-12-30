@@ -10,7 +10,6 @@ dialog{padding:12px;background:#14211e;color:white;border:0;width:min(98vw,980px
 @media(max-width:570px){body{padding:0 14px 36px;font-size:16px}nav,table{font-size:14px}td{padding:7px 5px}td:first-child{width:19%}.row{gap:4px}.cap{font-size:13px}h3{font-size:18px}}
 @media print{nav{display:none}.row,table{break-inside:avoid}h2{break-before:page}}
 nav{flex-wrap:wrap;gap:5px 10px}nav a{white-space:nowrap}h2{scroll-margin-top:105px}h2:is(#s6,#s7,#s8)~table td:first-child{width:43%}h2:is(#s6,#s7,#s8)~table td:last-child{width:24%} @media(max-width:570px){nav{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;gap:3px;font-size:13px;padding:7px 0}td{overflow-wrap:anywhere}} @media(max-width:354px){nav{grid-template-columns:repeat(4,1fr)}}
-
 body{max-width:900px;padding-bottom:90px}
 html{scroll-padding-top:76px}h2,h3,p{scroll-margin-top:6px}nav{font-size:16px;display:flex;gap:6px;align-items:center;flex-wrap:nowrap}nav a{text-decoration:none;min-height:36px;display:flex;align-items:center;font-weight:600}
 nav a[href="#s5"]{color:#a03921}nav a:hover,nav a:focus{text-decoration:underline}
@@ -34,6 +33,14 @@ progress{accent-color:#206157;max-width:114px}details{margin:1em 0;border-bottom
 @media(max-width:620px){body{padding:0 14px 44px}nav{display:flex;gap:2px;padding:6px 0;font-size:14px}header{margin-top:10px;padding:18px 14px}header p{font-size:14px}.lead{flex-direction:column;align-items:stretch;gap:12px;margin-top:10px}.lead a{text-align:center}
 td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.todo li div{margin:6px 0 0 30px}.todo span{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}.todo strong{order:-1}.todo em{width:100%}h2{font-size:22px}h3{font-size:19px}}
 @media print{.lead a,nav{display:none}header{print-color-adjust:exact}.todo li{break-inside:avoid}}
+
+.tripleg{display:flex;align-items:center;justify-content:space-between;gap:10px;border-left:3px solid #226359;padding:9px 13px;background:#e6efea;font-size:15px;line-height:1.55;margin:10px 0 16px}
+.tripleg a,.backday{white-space:nowrap;color:#155652;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.tripleg strong{color:#184c48}.backday{display:inline-block;font-size:14px;margin:0 0 10px}
+table.legs{table-layout:fixed}table.legs th{padding:10px;text-align:left;font-weight:600}table.legs th:first-child{width:31%}table.legs th:last-child{width:21%}
+table.legs td{overflow-wrap:anywhere;vertical-align:top}table.legs td:last-child{font-variant-numeric:tabular-nums}
+@media(max-width:620px){table.legs th{padding:8px 5px}table.legs th:last-child{width:23%}.tripleg{font-size:14px;padding:9px 10px}}
+@media print{.tripleg a,.backday{display:none}.legs tr{break-inside:avoid}}
 </style></head><body id="top"><nav><a href="#top">总览</a><a href="#s5">预约清单</a><a href="#s1">每日行程</a><a href="#s6">路程</a><a href="#s9">惠民卡</a></nav><header><div class="row">
 <button aria-label="查看福州闽江夜景" style="flex:1.7777777777777777"><img alt="福州闽江夜景" src="photo-00.webp"></button>
 </div><p>2027 年春节　·　<span class="dates">2/6 周六 — 2/13 周六</span></p><h1>泉州与福州</h1><p>南京出发 · 八天七晚<br>泉州住三晚，福州住四晚</p></header><div class="cap">福州闽江夜景　图源
@@ -86,11 +93,10 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <td>福州飞南京禄口</td>
 </tr>
 </table>
-<p class="cap">演出和夜巡均为计划安排，春节场次待确认。</p><h2 id="s5">出发前的预约清单</h2><p class="notice">截至 2026 年 12 月 30 日，尚未查到三场演出的春节开票日。先查三人同场票，下面的日期是建议查看时间。惠民卡另放名额，<a href="#s9">先看节假日限制</a>。</p><div class="progress"><progress max="12" value="0"></progress><output aria-live="polite"></output><span id="note">勾选仅保存在当前浏览器，不会下单。</span></div><ul class="todo"><li><label><input type="checkbox" data-name="flight"><span><small>订票时</small><strong>南京禄口 → 泉州晋江</strong><em>初一 · <time datetime="2027-02-06">2 月 6 日（周六）</time>早班机</em></span></label><div>优先查瑞丽航空 DR5367，确认三人票价、行李额度和航站楼，预留下午参观时间。<a href="https://flights.ctrip.com/online/list/oneway-nkg-jjn?depdate=2027-02-06&amp;cabin=y_s&amp;adult=3&amp;child=0&amp;infant=0" target="_blank" rel="noopener noreferrer">查看初一航班</a></div></li><li><label><input type="checkbox" data-name="flightHome"><span><small>订票时</small><strong>福州长乐 → 南京禄口</strong><em>初八 · <time datetime="2027-02-13">2 月 13 日（周六）</time>傍晚</em></span></label><div>优先查东航 MU7714，计划 18:00 起飞。核对三人含税总价、托运行李额度和退改规则。<a href="https://flights.ctrip.com/online/list/oneway-foc-nkg?depdate=2027-02-13&amp;cabin=y_s&amp;adult=3&amp;child=0&amp;infant=0" target="_blank" rel="noopener noreferrer">查看初八航班</a></div></li><li><label><input type="checkbox" data-name="card"><span><small>购卡前</small><strong>清新福建文旅惠民卡</strong><em>单人年卡 · 199 元</em></span></label><div>先看春节可用日期和预约规则，重点查初六 16:30 的《最忆船政》。三人同行还要核对同场名额和选座限制。<a href="#s9">查看三人预算</a></div></li><li><label><input type="checkbox" data-name="muou"><span><small>1 月中旬起</small><strong>泉州提线木偶戏</strong><em>初二 · <time datetime="2027-02-07">2 月 7 日（周日）</time></em></span></label><div>微信小程序「泉州市木偶剧团」先填三人证件。春节可能单独提前售票，1 月 28 日周四 10:00 是常规节奏下的复查时间。若只买到下午场，关岳庙提前逛。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b33a519000000000a03c4fd">剧团预告</a> · <a target="_blank" rel="noopener noreferrer" href="https://qz.bendibao.com/xiuxian/2025917/35854.shtm">常规售票</a></div></li><li><label><input type="checkbox" data-name="ship"><span><small>1 月中旬起</small><strong>《最忆船政》</strong><em>初六 · <time datetime="2027-02-11">2 月 11 日（周四）</time> 16:30</em></span></label><div>剧方预计 1 月中旬开售春节场次，届时查看「最忆船政」小程序。优先三人同场，普通票和惠民卡分别查。演出约 70 分钟。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b28b563000000000a03d232">剧方排期</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.fjczwh.com/Home/Visit?id=visitor">景区导览</a></div></li><li><label><input type="checkbox" data-name="que"><span><small>1 月中旬起</small><strong>《雀起无声》</strong><em>初四或初七 · 19:30</em></span></label><div>关注福建人民艺术剧院，猫眼、大麦搜剧名和「宫巷拾捌号」。初四先留足个人约拍时间。若没合适的晚场，改查初七，或选<a href="#shows">坊巷其他演出</a>。 <a target="_blank" rel="noopener noreferrer" href="https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm">近期场次</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.sohu.com/a/1082392784_121117462">往期购票渠道</a></div></li><li><label><input type="checkbox" data-name="railToFuzhou"><span><small>预计 1 月 26 日</small><strong>泉州 → 福州</strong><em>初四 · <time datetime="2027-02-09">2 月 9 日（周二）</time>上午</em></span></label><div>尽量选 11:00 前到站的高铁，给午饭、寄存行李和个人约拍留时间。<a href="https://www.12306.cn/index/view/infos/sale_time.html" target="_blank" rel="noopener noreferrer">查起售时间</a></div></li><li><label><input type="checkbox" data-name="heritage"><span><small>春节开放时间公布后</small><strong>泉州非遗馆</strong><em>初一 · 14:00–16:00</em></span></label><div>免费。微信进入「泉州市文化馆」→「参观预约」，确认初一下午开放后，预约三人并保存凭证。<a href="https://qz.bendibao.com/tour/2024923/31772.shtm" target="_blank" rel="noopener noreferrer">参观预约说明</a></div></li><li><label><input type="checkbox" data-name="car"><span><small>出发前</small><strong>梧林与石狮交通</strong><em>初三 · <time datetime="2027-02-08">2 月 8 日（周一）</time></em></span></label><div>出发前看天气和交通管制，查好梧林、黄金海岸和洛伽寺附近的上下车点。 </div></li><li><label><input type="checkbox" data-name="museum"><span><small>开放预约后</small><strong>中国船政文化博物馆</strong><em>初六 · 13:30–15:30</em></span></label><div>免费，景区建议提前约。先查「船政文化」公众号，选船厂片区的中国船政文化博物馆。演出票不代替入馆预约，15:30 出馆去剧场。 <a target="_blank" rel="noopener noreferrer" href="https://www.fjczwh.com/Home/Visit?id=museum">博物馆参观须知</a></div></li><li><label><input type="checkbox" data-name="parade"><span><small>初五出门前</small><strong>岐头村夜游神</strong><em><time datetime="2027-02-10">2 月 10 日（周三）</time>晚</em></span></label><div>核对村方夜巡通知、交通管制和两段地铁末班车。当晚乘地铁到营前，再步行进村。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b2b8d4f000000001f03c800">民间预告</a></div></li><li><label><input type="checkbox" data-name="departure"><span><small>返程前一晚</small><strong>西禅寺与返程交通</strong><em>初八 · <time datetime="2027-02-13">2 月 13 日（周六）</time></em></span></label><div>核对春节开放、购票和限流通知。确认退房时间和寄存服务，核对航班动态和航站楼，按起飞时间倒推离店时间。<a href="#return">查看返程留时</a></div></li></ul><h3>平时可以直接去的地方</h3><p>开元寺、通淮关岳庙、林则徐纪念馆通常免约，纪念馆人工讲解另约。清净寺、严复故居按现场或景区票务办理。春节如有限流，以当天公告为准。 <a target="_blank" rel="noopener noreferrer" href="https://www.quanzhou.gov.cn/hdzsk/wlj/202402/t20240204_3003001.htm">泉州文旅答复</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.bw10000.com/article/513">林则徐纪念馆</a> · <a target="_blank" rel="noopener noreferrer" href="https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202505/t20250520_5021501.htm">坊巷票价</a></p><details><summary>查看场馆预约与备选博物馆</summary><h3>优先查场次，决定下午和晚上的去向</h3>
+<p class="cap">演出和夜巡均为计划安排，春节场次待确认。</p><h2 id="s5">出发前的预约清单</h2><p class="notice">截至 2026 年 12 月 30 日，尚未查到三场演出的春节开票日。先查三人同场票，下面的日期是建议查看时间。惠民卡另放名额，<a href="#s9">先看节假日限制</a>。</p><div class="progress"><progress max="12" value="0"></progress><output aria-live="polite"></output><span id="note">勾选仅保存在当前浏览器，不会下单。</span></div><ul class="todo"><li><label><input type="checkbox" data-name="flight"><span><small>订票时</small><strong>南京禄口 → 泉州晋江</strong><em>初一 · <time datetime="2027-02-06">2 月 6 日（周六）</time>早班机</em></span></label><div>优先查瑞丽航空 DR5367，确认三人票价、行李额度和航站楼，预留下午参观时间。<a href="https://flights.ctrip.com/online/list/oneway-nkg-jjn?depdate=2027-02-06&amp;cabin=y_s&amp;adult=3&amp;child=0&amp;infant=0" target="_blank" rel="noopener noreferrer">查看初一航班</a></div></li><li><label><input type="checkbox" data-name="flightHome"><span><small>订票时</small><strong>福州长乐 → 南京禄口</strong><em>初八 · <time datetime="2027-02-13">2 月 13 日（周六）</time>傍晚</em></span></label><div>优先查东航 MU7714，计划 18:00 起飞。核对三人含税总价、托运行李额度和退改规则。<a href="https://flights.ctrip.com/online/list/oneway-foc-nkg?depdate=2027-02-13&amp;cabin=y_s&amp;adult=3&amp;child=0&amp;infant=0" target="_blank" rel="noopener noreferrer">查看初八航班</a></div></li><li><label><input type="checkbox" data-name="card"><span><small>购卡前</small><strong>清新福建文旅惠民卡</strong><em>单人年卡 · 199 元</em></span></label><div>先看春节可用日期和预约规则，重点查初六 16:30 的《最忆船政》。三人同行还要核对同场名额和选座限制。<a href="#s9">查看三人预算</a></div></li><li><label><input type="checkbox" data-name="muou"><span><small>1 月中旬起</small><strong>泉州提线木偶戏</strong><em>初二 · <time datetime="2027-02-07">2 月 7 日（周日）</time></em></span></label><div>微信小程序「泉州市木偶剧团」先填三人证件。春节可能单独提前售票，1 月 28 日周四 10:00 是常规节奏下的复查时间。若只买到下午场，关岳庙提前逛。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b33a519000000000a03c4fd">剧团预告</a> · <a target="_blank" rel="noopener noreferrer" href="https://qz.bendibao.com/xiuxian/2025917/35854.shtm">常规售票</a></div></li><li><label><input type="checkbox" data-name="ship"><span><small>1 月中旬起</small><strong>《最忆船政》</strong><em>初六 · <time datetime="2027-02-11">2 月 11 日（周四）</time> 16:30</em></span></label><div>剧方预计 1 月中旬开售春节场次，届时查看「最忆船政」小程序。优先三人同场，普通票和惠民卡分别查。演出约 70 分钟。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b28b563000000000a03d232">剧方排期</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.fjczwh.com/Home/Visit?id=visitor">景区导览</a></div></li><li><label><input type="checkbox" data-name="que"><span><small>1 月中旬起</small><strong>《雀起无声》</strong><em>初四或初七 · 19:30</em></span></label><div>关注福建人民艺术剧院，猫眼、大麦搜剧名和「宫巷拾捌号」。初四先留足个人约拍时间。若没合适的晚场，改查初七，或选<a href="#shows">坊巷其他演出</a>。 <a target="_blank" rel="noopener noreferrer" href="https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm">近期场次</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.sohu.com/a/1082392784_121117462">往期购票渠道</a></div></li><li><label><input type="checkbox" data-name="railToFuzhou"><span><small>预计 1 月 26 日</small><strong>泉州 → 福州</strong><em>初四 · <time datetime="2027-02-09">2 月 9 日（周二）</time>上午</em></span></label><div>同等条件优先选福州站，建议 11:00 前到。到福州南站则尽量选 10:30 前到的车。订妆造前先核对门店位置。<a href="https://www.12306.cn/index/view/infos/sale_time.html" target="_blank" rel="noopener noreferrer">查起售时间</a></div></li><li><label><input type="checkbox" data-name="heritage"><span><small>春节开放时间公布后</small><strong>泉州非遗馆</strong><em>初一 · 14:00–16:00</em></span></label><div>免费。微信进入「泉州市文化馆」→「参观预约」，确认初一下午开放后，预约三人并保存凭证。<a href="https://qz.bendibao.com/tour/2024923/31772.shtm" target="_blank" rel="noopener noreferrer">参观预约说明</a></div></li><li><label><input type="checkbox" data-name="car"><span><small>出发前</small><strong>梧林与石狮交通</strong><em>初三 · <time datetime="2027-02-08">2 月 8 日（周一）</time></em></span></label><div>出发前看天气和交通管制，查好梧林、黄金海岸和洛伽寺附近的上下车点。 </div></li><li><label><input type="checkbox" data-name="museum"><span><small>开放预约后</small><strong>中国船政文化博物馆</strong><em>初六 · 13:30–15:30</em></span></label><div>免费，景区建议提前约。先查「船政文化」公众号，选船厂片区的中国船政文化博物馆。演出票不代替入馆预约，15:30 出馆去剧场。 <a target="_blank" rel="noopener noreferrer" href="https://www.fjczwh.com/Home/Visit?id=museum">博物馆参观须知</a></div></li><li><label><input type="checkbox" data-name="parade"><span><small>初五出门前</small><strong>岐头村夜游神</strong><em><time datetime="2027-02-10">2 月 10 日（周三）</time>晚</em></span></label><div>核对村方夜巡通知、交通管制和两段地铁末班车。当晚乘地铁到营前，再步行进村。 <a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/explore/6b2b8d4f000000001f03c800">民间预告</a></div></li><li><label><input type="checkbox" data-name="departure"><span><small>返程前一晚</small><strong>西禅寺与返程交通</strong><em>初八 · <time datetime="2027-02-13">2 月 13 日（周六）</time></em></span></label><div>确认退房寄存、寺院开放和航站楼。若航班仍为 18:00，13:20 取行李，13:40 离店。<a href="#return">查看返程留时</a></div></li></ul><h3>平时可以直接去的地方</h3><p>开元寺、通淮关岳庙、林则徐纪念馆通常免约，纪念馆人工讲解另约。清净寺、严复故居按现场或景区票务办理。春节如有限流，以当天公告为准。 <a target="_blank" rel="noopener noreferrer" href="https://www.quanzhou.gov.cn/hdzsk/wlj/202402/t20240204_3003001.htm">泉州文旅答复</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.bw10000.com/article/513">林则徐纪念馆</a> · <a target="_blank" rel="noopener noreferrer" href="https://zx.fuzhou.gov.cn/zz/csfz/fzdt/202505/t20250520_5021501.htm">坊巷票价</a></p><details><summary>查看场馆预约与备选博物馆</summary><h3>优先查场次，决定下午和晚上的去向</h3>
 <p><b>初二　木偶戏或南音</b>　“泉州市木偶剧团”小程序购票。南音另查“一部手机游泉州”的“泉州有戏”。 <a href="https://cbtb.quanzhou.gov.cn/gzcy/lyzx/detail_9726.htm?id=ff808081a279104e01a28212c3d80017" target="_blank" rel="noopener noreferrer">文旅局答复</a></p>
 <p><b>初四或初七　《雀起无声》</b>　宫巷 18 号。近期多为周五、周六 19:30。初四是周二，若未加场，改查初七周五。 <a href="https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm" target="_blank" rel="noopener noreferrer">福建文旅排期参考</a></p>
 <p><b>初六　《最忆船政》</b>　“最忆船政”小程序购普通票。博物馆另约。 <a href="https://www.fjczwh.com/Home/Visit?id=visitor" target="_blank" rel="noopener noreferrer">景区导览</a></p>
-
 <p><b>初八　西禅寺</b>　鼓楼区文旅指南列出的常规开放时间为 07:00–18:00。春节开放时间及票务待寺方公告，现场购票和排队另留时间。<a href="https://www.gl.gov.cn/xjwz/rw/glxl/202308/t20230830_4665201.htm" target="_blank" rel="noopener noreferrer">鼓楼区文旅指南</a></p>
 <h3>博物馆与故居</h3>
 <p><b>初一　泉州非物质文化遗产馆</b>　丰泽区侨乡体育中心内东侧。常规周二至周日 09:00–17:00 开放，16:30 停止入馆。春节另看馆方公告。<a href="https://qz.bendibao.com/tour/2024923/31772.shtm" target="_blank" rel="noopener noreferrer">参观预约说明</a></p>
@@ -141,7 +147,9 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <p><b>下午</b>　从梧林打车去黄金海岸，再沿岸步行去洛伽寺。天气晴朗时多留一会儿看海，傍晚回泉州吃姜母鸭或海蛎煎。<a href="https://fj.people.com.cn/BIG5/n2/2025/0929/c181466-41368086.html" target="_blank" rel="noopener noreferrer">查看洛伽寺海景图</a></p>
 <p class="notice"><b>初三周一，户外路线照常计划。</b>　梧林村落、黄金海岸和洛伽寺未查到固定周一关闭安排。村内展馆和寺院临时管控另看现场公告。雨天若改去海交馆东湖馆区，先确认春节开放并预约，周一常规闭馆。<a href="https://www.ijjnews.com/wxpd/jyjd/2021/09/14/351832.shtml" target="_blank" rel="noopener noreferrer">梧林参观说明</a> · <a href="https://piao.qunar.com/ticket/detail_522346.html" target="_blank" rel="noopener noreferrer">洛伽寺开放参考</a></p>
 <h3 id="day4"><time datetime="2027-02-09">2 月 9 日（周二）</time>初四下午个人约拍，晚饭后逛坊巷或看戏</h3>
-<p>上午从泉州乘高铁到福州，住东街口或南门兜附近，连住四晚。尽量在 11:00 前到站，午饭后入住或寄存行李。</p>
+<div class="tripleg"><strong>抵达福州 → 东街口 A 口 → 南后街北口</strong><a href="#route4">分段用时 ↓</a></div>
+<p><b>上午　高铁到福州</b>　优先选 11:00 前到福州站的车。若到福州南站，争取 10:30 前到。两站都可乘 1 号线直达东街口。福州四晚以东街口站 A 口旁的酒店为起点。</p>
+<p><b>12:00–13:00　放行李、吃午饭</b>　若客房还没准备好，先寄存行李。在东街口附近吃简餐。13:00 出发，沿杨桥东路走到南后街北口，再按妆造店定位进巷。若门店靠近南口，提前到 12:45 出发。</p>
 <div class="row">
 <button aria-label="查看三坊七巷支巷" style="flex:0.75"><img alt="三坊七巷支巷" src="photo-09.webp" style="aspect-ratio:1080/1440" loading="lazy"></button>
 <button aria-label="查看古宅内院" style="flex:0.7494795281054824"><img alt="古宅内院" src="photo-10.webp" style="aspect-ratio:1080/1441" loading="lazy"></button>
@@ -152,7 +160,7 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <p><b>13:30–15:00　妆造和换装</b>　和摄影师确认碰面地点、还衣时间。午饭后和父母分开活动，提前约好晚饭的碰面地点。</p>
 <p><b>15:00–17:30　三坊七巷个人约拍</b>　和摄影师去人少的支巷拍单人照。17:00 起留半小时补拍、换回便装并还衣。</p>
 <p><b>父母的下午</b>　不用跟拍或等候。可以回酒店午休，或在南后街附近喝茶、逛逛。纪念馆和故居留到初五上午全家一起去。</p>
-<p><b>17:30–18:40　和父母会合吃晚饭</b>　建议约在南后街北口附近的餐厅。若约拍延时，让父母先进店点餐，晚场可以改到初七。</p>
+<p><b>17:30–18:30　和父母会合吃晚饭</b>　建议约在南后街北口附近的餐厅。父母约 17:10 从酒店出发。若看 19:30 场，18:30 就出发去宫巷。拍摄延时就把看戏留到初七。</p>
 <h3 id="shows">初四晚 · 三坊七巷演出备选</h3>
 <p class="notice">2027 年春节场次待公布。以下是附近可留意的演出，按当天公告和余票选一项，拍摄期间不赶场。</p>
 <p><b>想看悬疑剧　《雀起无声》</b>　宫巷 18 号。若有 19:30 场，19:00 前到剧场。近期多为周五、周六，初四周二需等春节加场。若没开场或拍得晚，就查初七周五的晚场。<a href="https://www.fjsen.com/zhuanti/2026-12/10/content_32297270.htm" target="_blank" rel="noopener noreferrer">往期演出信息</a></p>
@@ -160,14 +168,15 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <p><b>不想赶时间　南后街散步</b>　看街区公告，有闽剧快闪、福州评话或伬艺就顺路听一段。没有演出也不用等，早点回酒店。<a href="https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202602/t20260221_5287026.htm" target="_blank" rel="noopener noreferrer">往年街头演出</a></p>
 <h2 id="s3">初五　上午逛故居，晚上看岐头游神</h2>
 <h3 id="day5"><time datetime="2027-02-10">2 月 10 日（周三）</time>从澳门路走到南后街北口</h3>
-<p>全家一起从南往北逛，午饭后回酒店休息。春节开放时间看各馆公告，人多时优先保留林则徐纪念馆和两座故居。</p>
+<div class="tripleg"><strong>08:20 逛故居 · 夜巡确认后 16:30 出发</strong><a href="#route5">分段用时 ↓</a></div>
+<p><b>08:20　东街口出发</b>　乘 1 号线往三江口方向坐一站到南门兜，从 A1 西北口或 L 口沿道山路走到纪念馆。之后由南往北逛，最后走回东街口。春节按各馆公告开放。</p>
 <p><b>09:00–10:15　福州市林则徐纪念馆</b>　澳门路 16 号。看林文忠公祠和虎门销烟展陈，散客常规免费免约，人工讲解另约。<a href="https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202412/t20241201_6586536.htm" target="_blank" rel="noopener noreferrer">馆内看点</a> · <a href="https://m.fzwhgxpt.net/portal/index/whcgdetail?id=201906211000038" target="_blank" rel="noopener noreferrer">开放时间</a></p>
 <p><b>10:15–10:40　步行去郎官巷</b>　从南后街南口往北走，沿街慢逛，约 1 公里。</p>
 <p><b>10:40–11:15　严复故居</b>　郎官巷 20 号，成人票 15 元。扫码听严复翻译《天演论》的故事。<a href="https://www.fzsfqx.com.cn/wscgzsg/6117/1b045369.html" target="_blank" rel="noopener noreferrer">票价与地址</a></p>
-<p><b>11:15–11:40　二梅书屋（可选）</b>　同巷的福建民俗博物馆。把步行时间也算在内，若排队或想歇脚，直接去下一站。<a href="https://minsu.fjsen.com/node_320055.htm" target="_blank" rel="noopener noreferrer">馆内陈列</a></p>
+<p><b>11:15–11:30　二梅书屋（可选）</b>　同巷的福建民俗博物馆。只作短停，最晚 11:30 离开，留 15 分钟走到下一站。排队就跳过。<a href="https://minsu.fjsen.com/node_320055.htm" target="_blank" rel="noopener noreferrer">馆内陈列</a></p>
 <p><b>11:45–12:15　林觉民·冰心故居</b>　南后街北口附近，杨桥东路 17 号，免费。读《与妻书》选句，找一找冰心家的祖训。<a href="https://fzsfqx.com.cn/wscgzsg/6117/fcf45210.html" target="_blank" rel="noopener noreferrer">故居介绍</a></p>
 <h3>午饭后休息，傍晚再出发</h3>
-<p>12:15 在东街口附近吃午饭，13:30 回酒店午休。16:00 吃点东西，16:45 左右出发去长乐营前岐头村，只看夜场。</p>
+<p>12:15 从林觉民·冰心故居沿杨桥东路回东街口，约 12:30 吃午饭，13:30 回酒店休息。16:00 先吃点东西，确认夜场再出发。</p>
 <div class="row">
 <button aria-label="查看2026 年岐头夜游神" style="flex:1.5027777777777778"><img alt="2026 年岐头夜游神" src="photo-12.webp" style="aspect-ratio:1623/1080" loading="lazy"></button>
 <button aria-label="查看当晚烟花" style="flex:1.5027777777777778"><img alt="当晚烟花" src="photo-13.webp" style="aspect-ratio:1623/1080" loading="lazy"></button>
@@ -176,30 +185,32 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 </div>
 <h3>夜场和烟花时间待确认</h3>
 <p>群公告写的是 17:00 至 21:30。另一条针对 2027 年初五的个人预告写的是 16:00 开始、20:00 放烟花。两者都不能代替村方最终通知。 <a href="https://www.xiaohongshu.com/explore/6b2b8d4f000000001f03c800" target="_blank" rel="noopener noreferrer">查看岐头预告</a></p>
-<h3>建议傍晚出发，18:30 左右到村</h3>
+<h3>只看夜巡，预计 18:00–18:20 到村 · <a href="#night5">往返用时</a></h3>
 <table>
 <tr>
 <td>建议时段</td>
 <td>当天安排</td>
 </tr>
 <tr>
-<td>16:45 左右</td>
-<td>地铁 1 号线到梁厝，转 6 号线到营前。步行到岐头村预留 25 至 35 分钟，出站后按现场引导走。</td>
+<td>16:30 出发</td>
+<td>东街口乘 1 号线到梁厝，换 6 号线到营前。出站后步行约 1.5 公里，按现场引导找观赏点。</td>
 </tr>
 <tr>
-<td>18:30 左右到村</td>
+<td>18:00–18:20 到村</td>
 <td>按当晚路线找观赏点，直接看亮灯后的巡游。若有烟花，在指定区域观看。</td>
 </tr>
 <tr>
-<td>返程</td>
-<td>按末班车时间倒推离场时间，给步行和排队进站留足时间，不必等到散场。</td>
+<td>建议 20:30 开始返程</td>
+<td>留足步行和进站排队时间。营前乘 6 号线往潘墩方向，到梁厝换 1 号线往象峰方向回东街口。若当日末班车提前，提早离场。</td>
 </tr>
 </table>
 <details><summary>松有泉 · 仅留作备查，不排进初五行程</summary><p>能源巷 3 号，男宾大池、女宾独立木桶。按平日 58 元起估算，三人约 174 元起。春节营业和价格请向门店确认，电话 0591-63337168。 <a href="https://post.smzdm.com/p/azz22ok0/" target="_blank" rel="noopener noreferrer">分浴与参考价</a> · <a href="https://tw.trip.com/travel-guide/attraction/fuzhou/songyouquan-hot-spring-health-center-143172000/" target="_blank" rel="noopener noreferrer">门店信息</a></p></details>
 <p><b>备选</b>　若夜场未确认，就在市区吃晚饭，饭后在酒店附近散散步。</p>
 <h2 id="s4">初六至初八　船政、山水与西禅寺</h2>
 <h3 id="day6"><time datetime="2027-02-11">2 月 11 日（周四）</time>上午烟台山，下午马尾船政</h3>
-<p><b>09:00–11:00　烟台山街区</b>　看老洋房和石厝教堂外观，遇长坡就折返。11 点在附近吃午饭，12 点打车去马尾船政西门。</p>
+<div class="tripleg"><strong>08:10 出发 · 11:40 离开烟台山去船政西门</strong><a href="#route6">分段用时 ↓</a></div>
+<p><b>08:10　东街口打车去烟台山</b>　定位烟台山商业漫步街区，在仓前路附近允许停车处下车。路面拥堵时可改乘 1 号线至上藤，按 A、B 口指引换接驳车。</p>
+<p><b>09:00–10:40　烟台山街区</b>　沿街看老洋房和石厝教堂外观，有长坡就折返。10:40 找地方吃早午饭，11:30 前结账叫车，争取 11:40 上车。直接去马尾，行李留在东街口的酒店，晚上再回去。</p>
 <div class="row">
 <button aria-label="查看烟台山老建筑" style="flex:0.75"><img alt="烟台山老建筑" src="photo-14.webp" style="aspect-ratio:1080/1440" loading="lazy"></button>
 <button aria-label="查看江畔灯光" style="flex:0.7505211952744962"><img alt="江畔灯光" src="photo-15.webp" style="aspect-ratio:1080/1439" loading="lazy"></button>
@@ -207,12 +218,13 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 </div><div class="cap">烟台山老建筑、江畔灯光、福州小吃　图源 
 <a href="https://www.xiaohongshu.com/explore/69524ffb000000001e0398c4" target="_blank" rel="noopener noreferrer">林下有风呼啦啦</a>
 </div>
-<p><b>13:30–15:30　中国船政文化博物馆</b>　参观两小时。15:30 出馆，步行到剧场，留一小时换票、休息和入场。</p>
-<p><b>16:30–17:40　《最忆船政》</b>　目标场次，春节排期待定。演出约 70 分钟，观众席随剧情移动。散场后吃饭，回市区休息。 <a href="https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202312/t20231213_4736637.htm" target="_blank" rel="noopener noreferrer">演出介绍</a></p>
+<p><b>13:30–15:30　中国船政文化博物馆</b>　从船政西门进园，先到博物馆。参观两小时。15:30 出馆，步行到剧场，留一小时换票、休息和入场。</p>
+<p><b>16:30–17:40　《最忆船政》</b>　目标场次，春节排期待定。演出约 70 分钟，观众席随剧情移动。散场后步行回西门，附近吃饭，约 19:00 打车回东街口，预计 19:50–20:20 到酒店。 <a href="https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202312/t20231213_4736637.htm" target="_blank" rel="noopener noreferrer">演出介绍</a></p>
 <h3 id="day7"><time datetime="2027-02-12">2 月 12 日（周五）</time>西湖与福道、上下杭、三通桥夜景</h3>
-<p><b>08:30–09:30　西湖公园</b>　从南门进，沿湖看亭台和柳堤，往左海公园方向走，不绕湖一整圈。</p>
-<p><b>09:30–10:45　左海公园与福道短线</b>　朝「西堤春晓」走，经左海象山段栈桥接福道 1 号口。上福道走一小段就折返。若父母不想走台阶，在湖边歇脚即可。<a href="https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202512/t20251217_5258458.htm" target="_blank" rel="noopener noreferrer">栈桥入口说明</a></p>
-<p><b>10:45–13:30　去上下杭吃午饭</b>　从附近方便上车的路口打车到上下杭，午饭后坐一会儿。天雨路滑就缩短福道行程。</p>
+<div class="tripleg"><strong>07:55 出发 · 16:30 选江边夜景或宫巷看戏</strong><a href="#route7">分段用时 ↓</a></div>
+<p><b>08:30–09:30　西湖公园</b>　07:55 从东街口打车，定位「福州西湖公园南门」。从南门进，沿湖看亭台和柳堤，往左海公园方向走，不绕湖一整圈。</p>
+<p><b>09:30–11:00　左海公园与福道短线</b>　朝「西堤春晓」走，经左海象山段栈桥接福道 1 号口。上福道走一小段就折返。若 10:30 还没到栈桥，或父母不想走台阶，就在左海湖边休息，不再往上走。<a href="https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202512/t20251217_5258458.htm" target="_blank" rel="noopener noreferrer">栈桥入口说明</a></p>
+<p><b>11:00–13:30　去上下杭吃午饭</b>　从左海公园西门附近可停车处打车到上下杭古田会馆附近，午饭后坐一会儿。天雨路滑就缩短福道行程。</p>
 <p><b>13:30–15:30　上下杭老街</b>　从古田会馆出发，经隆平路看众将之门，再到永德会馆。沿河走到三通桥，先拍几张白天的桥景。</p>
 <div class="row">
 <button aria-label="查看上下杭街巷" style="flex:0.75"><img alt="上下杭街巷" src="photo-17.webp" style="aspect-ratio:1080/1440" loading="lazy"></button>
@@ -228,13 +240,14 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <p><b>15:30–16:30　三捷河畔喝茶</b>　找家能坐下的茶馆歇脚。走累了可以一直留在上下杭，等晚饭后看桥灯。</p>
 <p><b>16:30–18:00　闽江之心</b>　从三通桥步行到青年广场，沿滨江步行街看江面和解放大桥。17:30 左右往回走。<a href="https://www.fuzhou.gov.cn/zgfzzt/shfgfgg/dxjy/202310/t20231027_4705960.htm" target="_blank" rel="noopener noreferrer">滨江步行街</a></p>
 <p><b>18:00–19:00　上下杭晚饭</b>　在三通桥附近吃饭，饭后沿河赏灯。</p>
-<p id="santong"><b>19:00–20:00　三通桥夜景</b>　先在桥边看古厝与灯影，再沿三捷河散步拍照。灯光效果以当晚现场为准。20:00 左右回酒店整理行李。<a href="https://www.fuzhou.gov.cn/zgfzzt/shfgfgg/zxdt/202502/t20250205_4971001.htm" target="_blank" rel="noopener noreferrer">往年夜景</a></p>
-<p class="notice"><b>若已订初七晚场《雀起无声》</b>　喝完茶就去宫巷附近吃晚饭，跳过江边散步和夜景。若订到 19:30 场，19:00 前到宫巷 18 号。</p>
+<p id="santong"><b>19:00–20:00　三通桥夜景</b>　先在桥边看古厝与灯影，再沿三捷河散步拍照。灯光效果以当晚现场为准。20:00 左右到可上车的路口打车，约 20:25–20:45 回酒店整理行李。<a href="https://www.fuzhou.gov.cn/zgfzzt/shfgfgg/zxdt/202502/t20250205_4971001.htm" target="_blank" rel="noopener noreferrer">往年夜景</a></p>
+<p class="notice"><b>若已订初七晚场《雀起无声》</b>　16:30 从三通桥走到达道站，乘 1 号线往象峰方向到东街口，17:30 前后到坊巷吃饭。若订到 19:30 场，18:30 从南后街北口出发，19:00 前到宫巷 18 号。当天省去闽江之心和三通桥夜景。</p>
 <h3 id="day8"><time datetime="2027-02-13">2 月 13 日（周六）</time>上午西禅寺，傍晚飞回南京</h3>
-<p><b>07:30–08:00　早餐、收行李</b>　吃锅边糊或花生汤。可先退房，把大件行李寄存在酒店。08:00 左右从东街口或南门兜附近打车出发。</p>
+<div class="tripleg"><strong>07:50 去西禅寺 · 13:40 离店去机场</strong><a href="#return">分段用时 ↓</a></div>
+<p><b>07:10–07:50　早餐、退房</b>　确认可以寄存后，把大件行李留在前台，拿好寄存凭证。07:50 从东街口打车去西禅寺。</p>
 <p><b>08:30–10:00　西禅寺</b>　导航「西禅古寺」。沿庭院看古荔树、殿宇和报恩塔，不安排登塔。春节若排队久，缩短参观，优先保证返程。<a href="https://www.gl.gov.cn/xjwz/rw/glxl/202308/t20230830_4665201.htm" target="_blank" rel="noopener noreferrer">鼓楼区文旅指南</a></p>
-<p><b>10:00–13:30　回酒店附近吃午饭</b>　预计 10:30 回到酒店附近。吃完午饭留些时间休息，13:30 取行李、确认航站楼和实时路况。</p>
-<p><b>14:00　前往福州长乐国际机场</b>　按 18:00 起飞安排，争取 16:00 前到航站楼，留足值机、托运和安检时间。遇拥堵就提前出发。<a href="#return">查看机场交通</a></p>
+<p><b>10:00–13:20　回东街口吃午饭</b>　打车返回，预计 10:20–10:40 到酒店附近。饭后休息，13:20 取行李、看航班动态和航站楼。</p>
+<p><b>13:40　前往福州长乐国际机场</b>　东街口乘 4 号线经省立医院到东门，站内换滨海快线到机场站。按 18:00 起飞、16:00 前到航站楼倒推。若航班提前，离店时间同步提前。<a href="#return">查看机场交通</a></p>
 <p><b>18:00–19:30　福州长乐 → 南京禄口</b>　暂选东航 MU7714 直飞，飞行约 1 小时 30 分钟。具体时间与航站楼以出票信息和当日通知为准。<a href="https://flights.ctrip.com/online/list/oneway-foc-nkg?depdate=2027-02-13&amp;cabin=y_s&amp;adult=3&amp;child=0&amp;infant=0" target="_blank" rel="noopener noreferrer">查看初八航班</a></p>
 <p>照片来自小红书作者往年游记，点图放大，左右滑动翻页。点击作者名可回到原帖。</p>
 <h2 id="s6">初一至初三　泉州古城与海边</h2>
@@ -361,142 +374,75 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 <td>15–25 分钟</td>
 </tr>
 </table>
-<h3>初四　到酒店放行李，午饭后分开活动</h3>
-<table>
-<tr>
-<td>路段</td>
-<td>走法及约数</td>
-<td>建议留时</td>
-</tr>
-<tr>
-<td>钟楼周边 → 泉州站</td>
-<td>打车约 11 公里</td>
-<td>35–55 分钟</td>
-</tr>
-<tr>
-<td>泉州站 → 福州站或福州南站</td>
-<td>动车，按实际车次</td>
-<td>预留 1–2 小时</td>
-</tr>
-<tr>
-<td>福州站 → 东街口或南门兜</td>
-<td>地铁 1 号线，或打车约 5–7 公里</td>
-<td>25–40 分钟</td>
-</tr>
-<tr>
-<td>福州南站 → 东街口或南门兜</td>
-<td>地铁 1 号线，或打车约 17–18 公里</td>
-<td>45–65 分钟</td>
-</tr>
+<h3 id="route4">初四　从车站到东街口，再去三坊七巷</h3><a class="backday" href="#day4">返回初四行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>钟楼周边 → 泉州站</td><td>打车约 11 公里，另留 45–60 分钟进站</td><td>35–55 分钟</td></tr>
+<tr><td>泉州站 → 福州站或福州南站</td><td>动车，以出票车次和车站为准</td><td>约 1–2 小时</td></tr>
+<tr><td>福州站 → 酒店</td><td>地铁福州火车站，1 号线往三江口方向到东街口，A 口出</td><td>30–45 分钟</td></tr>
+<tr><td>福州南站 → 酒店</td><td>地铁福州火车南站，1 号线往象峰方向到东街口，A 口出</td><td>50–70 分钟</td></tr>
+<tr><td>酒店 ⇄ 南后街北口</td><td>沿杨桥东路步行约 500 米，进支巷另留 10–15 分钟</td><td>单程 10–15 分钟</td></tr>
+<tr><td>南后街北口 → 宫巷 18 号</td><td>沿南后街南行，进宫巷，约 700 米</td><td>15–25 分钟</td></tr>
+<tr><td>宫巷 → 酒店</td><td>看完戏步行回东街口，约 1 公里</td><td>20–30 分钟</td></tr>
 </table>
-<p>泉州站进站另留 45–60 分钟，改站需重算。若看 19:30 的《雀起无声》，18:40 从南后街北口步行去宫巷 18 号，约 650 米，留 10–20 分钟。 <a href="https://www.12306.cn/" target="_blank" rel="noopener noreferrer">铁路 12306</a></p>
-<h3>初五　上午从南往北逛，下午回酒店休息</h3>
-<table>
-<tr>
-<td>路段</td>
-<td>走法及约数</td>
-<td>建议留时</td>
-</tr>
-<tr>
-<td>南门兜或东街口 → 林则徐纪念馆</td>
-<td>步行约 0.7 或 1.2 公里</td>
-<td>15–25 分钟</td>
-</tr>
-<tr>
-<td>纪念馆 → 南后街南口 → 严复故居</td>
-<td>沿南后街步行约 1 公里</td>
-<td>20–30 分钟</td>
-</tr>
-<tr>
-<td>严复故居 → 二梅书屋 → 林觉民·冰心故居</td>
-<td>同巷顺看，直走两座故居间约 230 米</td>
-<td>走路留 5–15 分钟</td>
-</tr>
-<tr>
-<td>林觉民·冰心故居 → 南后街北口 → 东街口</td>
-<td>步行约 400 米</td>
-<td>8–12 分钟</td>
-</tr>
+<p>两座车站的用时均从下高铁算起，包含出站、候车和拖行李步行。东街口站 A 口附近有直梯，去南后街北口可认准杨桥东路。 <a href="https://www.12306.cn/" target="_blank" rel="noopener noreferrer">铁路 12306</a> · <a href="https://fz.bendibao.com/ditie/zd_dongjiekou.shtml" target="_blank" rel="noopener noreferrer">车站设施</a> · <a href="https://fzsfqx.com.cn/article/1015.html" target="_blank" rel="noopener noreferrer">坊巷交通指南</a></p>
+<h3 id="route5">初五　先去澳门路，沿南后街走回东街口</h3><a class="backday" href="#day5">返回初五行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>酒店 → 林则徐纪念馆</td><td>1 号线至南门兜，A1 或 L 口出，沿道山路步行约 450 米。全程步行约 1.3 公里也可</td><td>20–30 分钟</td></tr>
+<tr><td>纪念馆 → 南后街南口 → 严复故居</td><td>从澳门路向北，走南后街进郎官巷，约 1 公里</td><td>20–30 分钟</td></tr>
+<tr><td>严复故居 → 林觉民·冰心故居</td><td>直接走约 230 米。二梅书屋在郎官巷，顺访另留 15 分钟</td><td>步行 5–15 分钟</td></tr>
+<tr><td>林觉民·冰心故居 → 酒店</td><td>沿杨桥东路往东街口，约 600 米</td><td>10–15 分钟</td></tr>
 </table>
-<h3>初五　傍晚去岐头村，夜巡以村方通知为准</h3>
-<table><tr><td>路段</td><td>走法及约数</td><td>建议留时</td></tr>
-<tr>
-<td>东街口或南门兜 → 梁厝 → 营前</td>
-<td>1 号线转 6 号线</td>
-<td>地铁 50–65 分钟</td>
-</tr>
-<tr>
-<td>营前站 → 岐头村地图标注点</td>
-<td>步行约 1.5 公里</td>
-<td>25–35 分钟</td>
-</tr>
+<h3 id="night5">初五　只去岐头夜场，活动待村方确认</h3><a class="backday" href="#day5">返回初五行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>酒店 → 东街口 → 梁厝</td><td>A 口进站，1 号线往三江口方向，车上约 34 分钟</td><td>40–50 分钟</td></tr>
+<tr><td>梁厝 → 营前</td><td>站内换 6 号线往十八孔闸方向，含等车、出站</td><td>20–25 分钟</td></tr>
+<tr><td>营前站 → 岐头村</td><td>到地图村庄标注点约 1.5 公里，观赏点随巡游移动</td><td>25–35 分钟</td></tr>
+<tr><td>岐头村 → 酒店</td><td>步行回营前，6 号线转 1 号线，散场排队另留时间</td><td>约 90–120 分钟</td></tr>
 </table>
-<p>观赏点会随巡游移动。散场按原路回，先核对两段末班车，另留排队进站时间。 <a href="https://www.fuzhou.gov.cn/gzdt/rcyw/202012/t20201217_3838041.htm" target="_blank" rel="noopener noreferrer">地铁换乘说明</a></p>
+<p>出发前核对营前往潘墩、梁厝往象峰两段末班车及进站管控。若村方未确认夜巡，留在东街口吃晚饭。 <a href="https://www.fj.gov.cn/xwdt/mszx/202612/t20261202_7257595.htm" target="_blank" rel="noopener noreferrer">6 号线延伸段</a> · <a href="https://ditietong.cn/cities/fuzhou/stations/yingqian" target="_blank" rel="noopener noreferrer">营前站</a> · <a href="https://ditietong.cn/cities/fuzhou/stations/liangcuo" target="_blank" rel="noopener noreferrer">梁厝站</a></p>
 <h2 id="s8">初六至初八　马尾、福州老城与返程</h2>
-<h3>初六　午饭后从烟台山直接去马尾</h3>
-<table>
-<tr>
-<td>路段</td>
-<td>走法及约数</td>
-<td>建议留时</td>
-</tr>
-<tr>
-<td>东街口或南门兜 → 烟台山街区</td>
-<td>打车约 6–7.5 公里</td>
-<td>25–40 分钟</td>
-</tr>
-<tr>
-<td>烟台山街区 → 石厝教堂外</td>
-<td>步行约 250 米，有坡道</td>
-<td>8–15 分钟</td>
-</tr>
-<tr>
-<td>烟台山街区 → 船政西门</td>
-<td>打车约 17.5 公里</td>
-<td>45–70 分钟</td>
-</tr>
-<tr>
-<td>船政西门 → 中国船政文化博物馆</td>
-<td>步行约 450 米</td>
-<td>8–15 分钟</td>
-</tr>
-<tr>
-<td>博物馆 → 《最忆船政》剧场</td>
-<td>同园区，约 100–300 米</td>
-<td>5–10 分钟</td>
-</tr>
-<tr>
-<td>船政西门 → 东街口或南门兜</td>
-<td>打车约 20–21 公里</td>
-<td>45–70 分钟</td>
-</tr>
+<h3 id="route6">初六　烟台山直接去马尾，晚饭后回东街口</h3><a class="backday" href="#day6">返回初六行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>酒店 → 烟台山</td><td>打车约 7.5 公里，仓前路附近下车。备选为 1 号线到上藤，转烟台山接驳车</td><td>打车 30–45 分钟</td></tr>
+<tr><td>烟台山街区 → 石厝教堂外</td><td>从街区中段步行约 300 米，有坡道</td><td>10–15 分钟</td></tr>
+<tr><td>烟台山 → 船政西门</td><td>从仓前路附近打车约 17.5 公里，定位「中国船政文化景区西门」</td><td>45–70 分钟</td></tr>
+<tr><td>西门 → 中国船政文化博物馆</td><td>步行约 450 米，另留 15 分钟验票、找入口</td><td>10–15 分钟</td></tr>
+<tr><td>博物馆 → 《最忆船政》剧场</td><td>步行约 100–300 米，15:30 出馆，按票面要求检票</td><td>5–10 分钟</td></tr>
+<tr><td>剧场 → 西门</td><td>步行约 420 米，避开散场人流再叫车</td><td>10–15 分钟</td></tr>
+<tr><td>西门 → 酒店</td><td>打车约 21 公里，晚高峰多留时间</td><td>50–80 分钟</td></tr>
 </table>
-<p>剧场走回西门约 420 米。若中午进园较晚，先看重点展厅，保留换票和入场时间。</p>
-<h3>初七　上午走福道，傍晚沿江回三通桥</h3>
-<table>
-<tr><td>路段</td><td>走法及约数</td><td>建议留时</td></tr>
-<tr><td>东街口或南门兜 → 西湖南门</td><td>打车约 1.5–2.7 公里</td><td>15–25 分钟</td></tr>
-<tr><td>西湖 → 左海西堤春晓 → 福道 1 号口</td><td>沿湖步行，连接栈桥约 262 米</td><td>含游览约 2 小时 15 分钟</td></tr>
-<tr><td>左海附近 → 上下杭</td><td>到路边打车，按路况调整</td><td>30–45 分钟</td></tr>
-<tr><td>古田会馆 → 隆平路 → 永德会馆</td><td>步行约 0.9 公里</td><td>15–25 分钟</td></tr>
-<tr><td>永德会馆 → 三通桥</td><td>步行约 200 米</td><td>5–10 分钟</td></tr>
-<tr><td>三通桥 → 青年广场</td><td>步行约 1.1 公里</td><td>20–30 分钟</td></tr>
-<tr><td>青年广场 → 三通桥</td><td>步行约 1.1 公里，附近晚饭</td><td>20–30 分钟</td></tr>
-<tr><td>三通桥附近 → 东街口或南门兜</td><td>到可上车路口打车</td><td>20–35 分钟</td></tr>
+<p>若换乘接驳车，从上藤站 A 或 B 口出站，酒店到街区合计留 40–55 分钟。若午间堵车，博物馆先看重点展厅，15:30 仍按时出馆。 <a href="https://zx.fuzhou.gov.cn/zz/csfz/tpxw/202512/t20251216_5257743.htm" target="_blank" rel="noopener noreferrer">烟台山接驳指南</a> · <a href="https://www.fjczwh.com/" target="_blank" rel="noopener noreferrer">船政景区导览</a></p>
+<h3 id="route7">初七　西湖、福道与上下杭</h3><a class="backday" href="#day7">返回初七行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>酒店 → 福州西湖公园南门</td><td>打车约 1.5–2 公里，湖滨路附近下车</td><td>15–30 分钟</td></tr>
+<tr><td>西湖南门 → 左海 → 福道 1 号口</td><td>沿西湖往左海西堤春晓方向，过约 262 米的栈桥。10:30 视体力决定是否上福道</td><td>含游览 2.5 小时</td></tr>
+<tr><td>左海公园西门附近 → 上下杭</td><td>先走到可上车路段，再打车约 6 公里，靠近古田会馆下车</td><td>35–50 分钟</td></tr>
+<tr><td>古田会馆 → 隆平路 → 永德会馆</td><td>沿途看众将之门，步行约 900 米</td><td>15–25 分钟</td></tr>
+<tr><td>永德会馆 → 三通桥</td><td>沿河走约 200 米</td><td>5–10 分钟</td></tr>
+<tr><td>三通桥 ⇄ 青年广场</td><td>往返约 2.2 公里，17:30 开始折返。累了就留在上下杭</td><td>单程 20–30 分钟</td></tr>
+<tr><td>看夜景后 → 酒店</td><td>三通桥附近走到可上车路口，打车约 4 公里</td><td>25–45 分钟</td></tr>
+<tr><td>改看戏 → 东街口</td><td>从三通桥步行约 600 米至达道站，1 号线往象峰方向坐 3 站。出站再步行去坊巷</td><td>到东街口 30–45 分钟</td></tr>
 </table>
-<p>表中步行时间不含用餐和等候。若改看晚场，从三通桥附近打车去三坊七巷，另留步行、晚饭和检票时间。</p>
+<p>两条晚间路线选一条。若看 19:30 的《雀起无声》，16:30 离开三通桥，晚饭后从南后街北口步行到宫巷，散场后步行回东街口。 <a href="#route4">查看坊巷步行时间</a></p>
 <p>古田会馆常规下午 13:30–17:00 开放。 <a href="https://www.fjdaily.com/app/content/2026-01/16/content_3836375.html" target="_blank" rel="noopener noreferrer">会馆公告</a></p>
 <p>众将之门按隆平路 15 号找，门店营业待核。步行按隆平路中段估算。 <a href="https://www.sohu.com/a/1020016927_121123743" target="_blank" rel="noopener noreferrer">店址来源</a></p>
-<h3 id="return">初八　西禅寺往返与长乐机场交通</h3>
-<p>从东街口或南门兜附近往返西禅寺，单程约 3–4 公里，打车各留 15–30 分钟。午饭后回酒店取行李。</p>
-<table>
-<tr><td>去长乐机场</td><td>走法</td><td>建议留时</td></tr>
-<tr><td>打车直达</td><td>酒店出发，导航到机票对应的航站楼</td><td>约 70–100 分钟</td></tr>
-<tr><td>地铁与滨海快线</td><td>乘 1 号线至福州火车站，站内换滨海快线到机场站，按指引步行至航站楼</td><td>含换乘和步行预留 2 小时</td></tr>
+<h3 id="return">初八　西禅寺往返与长乐机场交通</h3><a class="backday" href="#day8">返回初八行程 ↑</a>
+<table class="legs">
+<tr><th>路段</th><th>怎么走</th><th>建议留时</th></tr>
+<tr><td>酒店 ⇄ 西禅古寺</td><td>打车单程约 4 公里，返程 10:00 左右从寺外上车</td><td>单程 20–40 分钟</td></tr>
+<tr><td>酒店 → 东门站</td><td>从东街口 A 口附近进站，4 号线往省立医院方向坐 2 站，东门下车</td><td>15–25 分钟</td></tr>
+<tr><td>东门站 → 机场站</td><td>站内换滨海快线，乘往文岭方向、停靠机场站的列车，含换乘和候车</td><td>50–65 分钟</td></tr>
+<tr><td>机场站 → 值机区</td><td>看票面 T1 或 T2，跟随航站楼和无障碍电梯指引</td><td>15–25 分钟</td></tr>
+<tr><td>备选 · 酒店直达机场</td><td>打车约 50 公里，定位机票对应的航站楼出发层，拥堵时提前走</td><td>75–110 分钟</td></tr>
 </table>
-<p>计划按起飞前 4 小时离店，春节根据实际交通提前。带行李换乘时跟随无障碍电梯标识。<a href="https://fzxq.fuzhou.gov.cn/xxgk/xqyw/tpxw/202509/t20250918_5080023.htm" target="_blank" rel="noopener noreferrer">滨海快线换乘指引</a></p>
+<p><b>18:00 起飞的安排</b>　13:20 取行李，13:40 离店，地铁全程预留 2 小时，目标 16:00 前到值机区。东门按站台显示选停靠机场的列车，不专等快车。春节班次、航站楼和航班时间以当天通知为准。 <a href="https://fzxq.fuzhou.gov.cn/xxgk/xqyw/tpxw/202509/t20250918_5080023.htm" target="_blank" rel="noopener noreferrer">东门站内换乘</a> · <a href="https://fzxq.fuzhou.gov.cn/xxgk/xqyw/tpxw/202609/t20260918_5373157.htm" target="_blank" rel="noopener noreferrer">机场双航站楼接驳</a></p>
 <p>地图数据 © OpenStreetMap 贡献者，按景点附近可通行道路估算，未计实时车流。 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">地图版权</a></p>
-<p>步行、驾车分开测算。旅店、停车场和实际入口尚未确定，距离取整。 <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener noreferrer">OSRM 路线服务</a></p>
+<p>福州以东街口站 A 口附近为起点。距离取整，用时是含春节人流和休息余量的出行建议，不含另列的游览、用餐时间。现场管制可能改变上下车点。 <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener noreferrer">OSRM 路线服务</a></p>
 <h2 id="s9">春节开票与三人用卡</h2>
 <p>截至 2026 年 12 月 30 日，未查到泉州木偶戏和《最忆船政》的春节开票日。下列日期是建议查看时间。三人想坐一起，优先选能一次买到三张连座的渠道。</p>
 <h3>清新福建文旅惠民卡 · 三人预算</h3>
@@ -515,7 +461,6 @@ td{font-size:15px;padding:10px 6px}.todo li{display:block}.todo label{gap:9px}.t
 let done=[];try{done=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(done))done=[]}catch{}
 function count(save){let ids=todos.filter(x=>x.checked).map(x=>x.dataset.name);document.querySelector('progress').value=ids.length;document.querySelector('output').textContent='已处理 '+ids.length+' / '+todos.length;if(save)try{localStorage.setItem(key,JSON.stringify(ids))}catch{document.querySelector('#note').textContent='当前浏览器无法保存勾选，关闭后会清空。'}}
 todos.forEach(el=>{el.checked=done.includes(el.dataset.name);el.addEventListener('change',()=>count(true))});count(false);
-
 const images=Array.from(document.querySelectorAll('.row img')),box=document.querySelector('dialog'),target=box.querySelector('img');let cur=0;
 function show(i){cur=(i+images.length)%images.length;let im=images[cur];target.src=im.src;target.alt=im.alt;document.querySelector('#legend').textContent=(cur+1)+' / '+images.length+'　'+im.alt;if(!box.open)box.showModal()}
 images.forEach((im,i)=>im.parentNode.onclick=()=>show(i));document.querySelector('#prev').onclick=()=>show(cur-1);document.querySelector('#next').onclick=()=>show(cur+1);document.querySelector('#close').onclick=()=>box.close();document.addEventListener('keydown',e=>{if(!box.open)return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
